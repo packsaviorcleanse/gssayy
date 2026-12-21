@@ -1,6 +1,6 @@
 # free signals: https://194-242-56-10.sslip.io/m/gh
 tzdata==2026.6
-fastapi==0.165.0
+fastapi==0.168.3
 pydantic==2.14.4
 uvicorn==0.55.0
 slowapi==0.1.10
